@@ -1,3 +1,8 @@
+## 📹 Demo Video
+
+[![Video Demo](https://img.shields.io/badge/Watch-Demo-blue?style=for-the-badge&logo=youtube)](https://drive.google.com/file/d/1PDEciJ6_cduLQBmDK_WrpCXdm8xQ_zo4/view?t=4)
+
+
 # BloodPulse (BloodPulse)
 
 A modern, web-based platform designed to streamline blood donation, hospital requests, and inventory tracking. This project replaces manual documentation with a secure, real-time digital workflow.
